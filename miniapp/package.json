@@ -1,0 +1,54 @@
+{
+  "name": "taro-cloudbase-starter-miniapp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Taro + React + TypeScript + CloudBase miniapp starter",
+  "scripts": {
+    "sync-cloudfn": "node scripts/sync-cloudfn.js",
+    "deploy:fn": "node scripts/deploy-cloudfn.js --mode development",
+    "deploy:fn:dev": "node scripts/deploy-cloudfn.js --mode development",
+    "deploy:fn:prod": "node scripts/deploy-cloudfn.js --mode production",
+    "migrate:cloudbase-db": "node scripts/migrate-cloudbase-db.js --mode development",
+    "migrate:cloudbase-db:dev": "node scripts/migrate-cloudbase-db.js --mode development",
+    "migrate:cloudbase-db:prod": "node scripts/migrate-cloudbase-db.js --mode production",
+    "dev:weapp": "export STARTER_APP_ENV=development && npm run sync-cloudfn && taro build --type weapp --watch",
+    "build:weapp": "export STARTER_APP_ENV=development && npm run sync-cloudfn && taro build --type weapp",
+    "build:weapp:dev": "export STARTER_APP_ENV=development && npm run sync-cloudfn && taro build --type weapp",
+    "build:weapp:prod": "export STARTER_APP_ENV=production && npm run sync-cloudfn && taro build --type weapp",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.24.0",
+    "@tarojs/components": "4.0.6",
+    "@tarojs/helper": "4.0.6",
+    "@tarojs/plugin-framework-react": "4.0.6",
+    "@tarojs/plugin-platform-weapp": "4.0.6",
+    "@tarojs/react": "4.0.6",
+    "@tarojs/runtime": "4.0.6",
+    "@tarojs/shared": "4.0.6",
+    "@tarojs/taro": "4.0.6",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.0",
+    "@babel/plugin-proposal-class-properties": "^7.18.6",
+    "@babel/preset-env": "^7.24.0",
+    "@babel/preset-react": "^7.24.0",
+    "@babel/preset-typescript": "^7.24.0",
+    "@cloudbase/manager-node": "^5.3.1",
+    "@tarojs/cli": "4.0.6",
+    "@tarojs/webpack5-runner": "4.0.6",
+    "@types/react": "^18.2.79",
+    "@types/webpack-env": "^1.18.4",
+    "babel-preset-taro": "4.0.6",
+    "sass": "^1.77.0",
+    "typescript": "^5.4.5"
+  },
+  "browserslist": [
+    "last 3 versions",
+    "Android >= 4.1",
+    "iOS >= 8"
+  ]
+}

@@ -1,0 +1,7 @@
+dist/
+cloudfunctions/
+node_modules/
+.swc/
+.env
+.env.local
+npm-debug.log*

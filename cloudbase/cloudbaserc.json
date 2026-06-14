@@ -1,0 +1,12 @@
+{
+  "envId": "",
+  "functionRoot": "./functions",
+  "functions": [
+    {
+      "name": "api",
+      "timeout": 20,
+      "runtime": "Nodejs16.13",
+      "memorySize": 256
+    }
+  ]
+}
